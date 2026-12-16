@@ -1,0 +1,56 @@
+name: Package the two quick start guides
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  repackage:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      RELEASE: v1.0-r2
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 224913d4e8d11e06784d7845b6e5c811c011b599
+          persist-credentials: false
+      - name: Verify the original Windows packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$RELEASE" --jq .object.sha)" = "$(git rev-parse HEAD)"
+          test "$(gh release view "$RELEASE" -R "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = true
+          gh release download v1.0 -R "$GITHUB_REPOSITORY" -p 'Balagan-1.0-Full.zip' -p 'Balagan-1.0.exe'
+          echo '39f0c1bbadbc0dca914fe8dc212ff541824df2b93106c84abb74dda9eab160a1  Balagan-1.0-Full.zip' | sha256sum -c -
+          echo '1d1647d81db5ccc05f33b08d87f3245247437fffe16715d9ddb1f3fdff9104dd  Balagan-1.0.exe' | sha256sum -c -
+      - name: Replace only the instructions and check every file
+        run: |
+          mv Balagan-1.0-Full.zip original.zip
+          cp original.zip Balagan-1.0-Full.zip
+          zip -q -d Balagan-1.0-Full.zip 'Быстрый старт.txt'
+          python3 - <<'PY'
+          from zipfile import ZipFile, ZIP_DEFLATED
+          from pathlib import Path
+          guides = ['Быстрый старт.txt', 'Quick Start.txt']
+          archive = 'Balagan-1.0-Full.zip'
+          with ZipFile(archive, 'a', ZIP_DEFLATED) as dest:
+              for name in guides:
+                  dest.write(name, name)
+          with ZipFile('original.zip') as src, ZipFile(archive) as dest:
+              assert set(dest.namelist()) == set(src.namelist()) | set(guides)
+              assert len(dest.namelist()) == len(set(dest.namelist()))
+              for name in dest.namelist():
+                  expected = Path(name).read_bytes() if name in guides else src.read(name)
+                  assert dest.read(name) == expected, name
+          PY
+          sha256sum Balagan-1.0-Full.zip Balagan-1.0.exe > Balagan-1.0-SHA256.txt
+      - name: Upload to the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$RELEASE" -R "$GITHUB_REPOSITORY" Balagan-1.0-Full.zip Balagan-1.0.exe Balagan-1.0-SHA256.txt
