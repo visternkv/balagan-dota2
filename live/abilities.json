@@ -1,0 +1,872 @@
+{
+ "arc_warden_flux": [
+  "arc-warden",
+  "Flux",
+  4
+ ],
+ "arc_warden_magnetic_field": [
+  "arc-warden",
+  "Magnetic Field",
+  4
+ ],
+ "arc_warden_spark_wraith": [
+  "arc-warden",
+  "Spark Wraith",
+  5
+ ],
+ "arc_warden_tempest_double": [
+  "arc-warden",
+  "Tempest Double",
+  2
+ ],
+ "axe_berserkers_call": [
+  "axe",
+  "Berserker's Call",
+  4
+ ],
+ "axe_battle_hunger": [
+  "axe",
+  "Battle Hunger",
+  4
+ ],
+ "axe_counter_helix": [
+  "axe",
+  "Counter Helix",
+  4
+ ],
+ "axe_culling_blade": [
+  "axe",
+  "Culling Blade",
+  4
+ ],
+ "bex_cosmic_horrors": [
+  "bex-and-bogg",
+  "Cosmic Horrors",
+  4
+ ],
+ "bex_eldritch_grasp": [
+  "bex-and-bogg",
+  "Eldritch Grasp",
+  4
+ ],
+ "bex_shriek": [
+  "bex-and-bogg",
+  "Shriek of Shuggoth",
+  4
+ ],
+ "bex_tendril": [
+  "bex-and-bogg",
+  "Tendril from Beyond",
+  2
+ ],
+ "bex_shriek_stop": [
+  "bex-and-bogg",
+  "Stop Shriek",
+  0
+ ],
+ "bex_howling_mass": [
+  "bex-and-bogg",
+  "The Howling Mass",
+  5
+ ],
+ "bex_engorge": [
+  "bex-and-bogg",
+  "Engorge",
+  2
+ ],
+ "bex_madness": [
+  "bex-and-bogg",
+  "Unstoppable Madness",
+  0
+ ],
+ "crystal_maiden_crystal_nova": [
+  "crystal-maiden",
+  "Crystal Nova",
+  4
+ ],
+ "crystal_maiden_frostbite": [
+  "crystal-maiden",
+  "Frostbite",
+  4
+ ],
+ "crystal_maiden_brilliance_aura": [
+  "crystal-maiden",
+  "Arcane Aura",
+  3
+ ],
+ "crystal_maiden_crystal_clone": [
+  "crystal-maiden",
+  "Crystal Clone",
+  0
+ ],
+ "crystal_maiden_freezing_field": [
+  "crystal-maiden",
+  "Freezing Field",
+  4
+ ],
+ "crystal_maiden_freezing_field_stop": [
+  "crystal-maiden",
+  "Stop Freezing Field",
+  0
+ ],
+ "dark_seer_vacuum": [
+  "dark-seer",
+  "Vacuum",
+  4
+ ],
+ "dark_seer_ion_shell": [
+  "dark-seer",
+  "Ion Shell",
+  4
+ ],
+ "dark_seer_surge": [
+  "dark-seer",
+  "Surge",
+  6
+ ],
+ "dark_seer_normal_punch": [
+  "dark-seer",
+  "Normal Punch",
+  2
+ ],
+ "dark_seer_wall_of_replica": [
+  "dark-seer",
+  "Wall of Replica",
+  4
+ ],
+ "dawnbreaker_fire_wreath": [
+  "dawnbreaker",
+  "Starbreaker",
+  4
+ ],
+ "dawnbreaker_celestial_hammer": [
+  "dawnbreaker",
+  "Celestial Hammer",
+  4
+ ],
+ "dawnbreaker_luminosity": [
+  "dawnbreaker",
+  "Luminosity",
+  3
+ ],
+ "dawnbreaker_converge": [
+  "dawnbreaker",
+  "Converge",
+  0
+ ],
+ "dawnbreaker_solar_guardian": [
+  "dawnbreaker",
+  "Solar Guardian",
+  5
+ ],
+ "dazzle_poison_touch": [
+  "dazzle",
+  "Poison Touch",
+  4
+ ],
+ "dazzle_shallow_grave": [
+  "dazzle",
+  "Shallow Grave",
+  4
+ ],
+ "dazzle_shadow_wave": [
+  "dazzle",
+  "Shadow Wave",
+  4
+ ],
+ "dazzle_through_the_realm": [
+  "dazzle",
+  "Through the Realm",
+  0
+ ],
+ "dazzle_nothl_projection": [
+  "dazzle",
+  "Nothl Projection",
+  4
+ ],
+ "dazzle_nothl_projection_end": [
+  "dazzle",
+  "End Projection",
+  0
+ ],
+ "gyrocopter_rocket_barrage": [
+  "gyrocopter",
+  "Rocket Barrage",
+  4
+ ],
+ "gyrocopter_homing_missile": [
+  "gyrocopter",
+  "Homing Missile",
+  4
+ ],
+ "gyrocopter_flak_cannon": [
+  "gyrocopter",
+  "Flak Cannon",
+  4
+ ],
+ "gyrocopter_side_gunner_spawn_ability": [
+  "gyrocopter",
+  "Side Gunner",
+  2
+ ],
+ "gyrocopter_call_down": [
+  "gyrocopter",
+  "Call Down",
+  4
+ ],
+ "hoodwink_acorn_shot": [
+  "hoodwink",
+  "Acorn Shot",
+  4
+ ],
+ "hoodwink_bushwhack": [
+  "hoodwink",
+  "Bushwhack",
+  4
+ ],
+ "hoodwink_scurry": [
+  "hoodwink",
+  "Scurry",
+  3
+ ],
+ "hoodwink_decoy": [
+  "hoodwink",
+  "Decoy",
+  2
+ ],
+ "hoodwink_hunters_boomerang": [
+  "hoodwink",
+  "Hunter's Boomerang",
+  2
+ ],
+ "hoodwink_sharpshooter": [
+  "hoodwink",
+  "Sharpshooter",
+  3
+ ],
+ "hoodwink_sharpshooter_release": [
+  "hoodwink",
+  "End Sharpshooter",
+  0
+ ],
+ "invoker_quas": [
+  "invoker",
+  "Quas",
+  1
+ ],
+ "invoker_wex": [
+  "invoker",
+  "Wex",
+  1
+ ],
+ "invoker_exort": [
+  "invoker",
+  "Exort",
+  1
+ ],
+ "invoker_cold_snap": [
+  "invoker",
+  "Cold Snap",
+  2
+ ],
+ "invoker_ghost_walk": [
+  "invoker",
+  "Ghost Walk",
+  2
+ ],
+ "invoker_tornado": [
+  "invoker",
+  "Tornado",
+  2
+ ],
+ "invoker_emp": [
+  "invoker",
+  "E.M.P.",
+  3
+ ],
+ "invoker_alacrity": [
+  "invoker",
+  "Alacrity",
+  2
+ ],
+ "invoker_chaos_meteor": [
+  "invoker",
+  "Chaos Meteor",
+  2
+ ],
+ "invoker_sun_strike": [
+  "invoker",
+  "Sun Strike",
+  2
+ ],
+ "invoker_forge_spirit": [
+  "invoker",
+  "Forge Spirit",
+  3
+ ],
+ "invoker_ice_wall": [
+  "invoker",
+  "Ice Wall",
+  2
+ ],
+ "invoker_deafening_blast": [
+  "invoker",
+  "Deafening Blast",
+  2
+ ],
+ "keeper_of_the_light_illuminate": [
+  "keeper-of-the-light",
+  "Illuminate",
+  3
+ ],
+ "keeper_of_the_light_blinding_light": [
+  "keeper-of-the-light",
+  "Blinding Light",
+  5
+ ],
+ "keeper_of_the_light_chakra_magic": [
+  "keeper-of-the-light",
+  "Chakra Magic",
+  4
+ ],
+ "keeper_of_the_light_radiant_bind": [
+  "keeper-of-the-light",
+  "Solar Bind",
+  0
+ ],
+ "keeper_of_the_light_will_o_wisp": [
+  "keeper-of-the-light",
+  "Will-O-Wisp",
+  1
+ ],
+ "keeper_of_the_light_spirit_form": [
+  "keeper-of-the-light",
+  "Spirit Form",
+  4
+ ],
+ "keeper_of_the_light_illuminate_end": [
+  "keeper-of-the-light",
+  "Release Illuminate",
+  0
+ ],
+ "kez_echo_slash": [
+  "kez",
+  "Echo Slash",
+  4
+ ],
+ "kez_grappling_claw": [
+  "kez",
+  "Grappling Claw",
+  3
+ ],
+ "kez_kazurai_katana": [
+  "kez",
+  "Kazurai Katana",
+  3
+ ],
+ "kez_raptor_dance": [
+  "kez",
+  "Raptor Dance",
+  4
+ ],
+ "kez_falcon_rush": [
+  "kez",
+  "Falcon Rush",
+  4
+ ],
+ "kez_talon_toss": [
+  "kez",
+  "Talon Toss",
+  4
+ ],
+ "kez_shodo_sai": [
+  "kez",
+  "Shodo Sai",
+  4
+ ],
+ "kez_ravens_veil": [
+  "kez",
+  "Raven's Veil",
+  3
+ ],
+ "kez_shodo_sai_parry_cancel": [
+  "kez",
+  "Cancel",
+  0
+ ],
+ "kunkka_torrent": [
+  "kunkka",
+  "Torrent",
+  4
+ ],
+ "kunkka_tidebringer": [
+  "kunkka",
+  "Tidebringer",
+  4
+ ],
+ "kunkka_x_marks_the_spot": [
+  "kunkka",
+  "X Marks the Spot",
+  3
+ ],
+ "kunkka_tidal_wave": [
+  "kunkka",
+  "Tidal Wave",
+  2
+ ],
+ "kunkka_ghostship": [
+  "kunkka",
+  "Ghostship",
+  6
+ ],
+ "kunkka_return": [
+  "kunkka",
+  "Return",
+  0
+ ],
+ "largo_catchy_lick": [
+  "largo",
+  "Catchy Lick",
+  4
+ ],
+ "largo_frogstomp": [
+  "largo",
+  "Frogstomp",
+  4
+ ],
+ "largo_croak_of_genius": [
+  "largo",
+  "Croak of Genius",
+  3
+ ],
+ "largo_amphibian_rhapsody": [
+  "largo",
+  "Amphibian Rhapsody",
+  1
+ ],
+ "largo_song_fight_song": [
+  "largo",
+  "Bullbelly Blitz",
+  1
+ ],
+ "largo_song_double_time": [
+  "largo",
+  "Hotfeet Hustle",
+  1
+ ],
+ "largo_song_good_vibrations": [
+  "largo",
+  "Island Elixir",
+  1
+ ],
+ "legion_commander_overwhelming_odds": [
+  "legion-commander",
+  "Overwhelming Odds",
+  6
+ ],
+ "legion_commander_press_the_attack": [
+  "legion-commander",
+  "Press The Attack",
+  5
+ ],
+ "legion_commander_moment_of_courage": [
+  "legion-commander",
+  "Moment of Courage",
+  3
+ ],
+ "legion_commander_gladiators_unite": [
+  "legion-commander",
+  "Gladiators, Unite!",
+  4
+ ],
+ "lina_dragon_slave": [
+  "lina",
+  "Dragon Slave",
+  4
+ ],
+ "lina_light_strike_array": [
+  "lina",
+  "Light Strike Array",
+  4
+ ],
+ "lina_fiery_soul": [
+  "lina",
+  "Fiery Soul",
+  3
+ ],
+ "lina_flame_cloak": [
+  "lina",
+  "Flame Cloak",
+  2
+ ],
+ "lina_laguna_blade": [
+  "lina",
+  "Laguna Blade",
+  3
+ ],
+ "marci_grapple": [
+  "marci",
+  "Dispose",
+  4
+ ],
+ "marci_companion_run": [
+  "marci",
+  "Rebound",
+  4
+ ],
+ "marci_bodyguard": [
+  "marci",
+  "Bodyguard",
+  4
+ ],
+ "marci_unleash": [
+  "marci",
+  "Unleash",
+  4
+ ],
+ "mars_spear": [
+  "mars",
+  "Spear of Mars",
+  6
+ ],
+ "mars_gods_rebuke": [
+  "mars",
+  "God's Rebuke",
+  4
+ ],
+ "mars_bulwark": [
+  "mars",
+  "Bulwark",
+  3
+ ],
+ "mars_arena_of_blood": [
+  "mars",
+  "Arena Of Blood",
+  6
+ ],
+ "mirana_starfall": [
+  "mirana",
+  "Starstorm",
+  4
+ ],
+ "mirana_arrow": [
+  "mirana",
+  "Sacred Arrow",
+  3
+ ],
+ "mirana_leap": [
+  "mirana",
+  "Leap",
+  3
+ ],
+ "mirana_solar_flare": [
+  "mirana",
+  "Solar Flare",
+  4
+ ],
+ "muerta_dead_shot": [
+  "muerta",
+  "Dead Shot",
+  5
+ ],
+ "muerta_the_calling": [
+  "muerta",
+  "The Calling",
+  5
+ ],
+ "muerta_gunslinger": [
+  "muerta",
+  "Gunslinger",
+  3
+ ],
+ "muerta_spectral_slug": [
+  "muerta",
+  "Spectral Blast",
+  2
+ ],
+ "muerta_pierce_the_veil": [
+  "muerta",
+  "Pierce the Veil",
+  4
+ ],
+ "oracle_fortunes_end": [
+  "oracle",
+  "Fortune's End",
+  4
+ ],
+ "oracle_fates_edict": [
+  "oracle",
+  "Fate's Edict",
+  4
+ ],
+ "oracle_purifying_flames": [
+  "oracle",
+  "Purifying Flames",
+  4
+ ],
+ "oracle_rain_of_destiny": [
+  "oracle",
+  "Rain of Destiny",
+  2
+ ],
+ "oracle_false_promise": [
+  "oracle",
+  "False Promise",
+  4
+ ],
+ "snapfire_scatterblast": [
+  "snapfire",
+  "Scatterblast",
+  4
+ ],
+ "snapfire_firesnap_cookie": [
+  "snapfire",
+  "Firesnap Cookie",
+  4
+ ],
+ "snapfire_lil_shredder": [
+  "snapfire",
+  "Lil' Shredder",
+  4
+ ],
+ "snapfire_gobble_up": [
+  "snapfire",
+  "Gobble Up",
+  0
+ ],
+ "snapfire_spit_creep": [
+  "snapfire",
+  "Spit Out",
+  0
+ ],
+ "snapfire_mortimer_kisses": [
+  "snapfire",
+  "Mortimer Kisses",
+  5
+ ],
+ "sniper_shrapnel": [
+  "sniper",
+  "Shrapnel",
+  4
+ ],
+ "sniper_headshot": [
+  "sniper",
+  "Headshot",
+  3
+ ],
+ "sniper_take_aim": [
+  "sniper",
+  "Take Aim",
+  3
+ ],
+ "sniper_concussive_grenade": [
+  "sniper",
+  "Concussive Grenade",
+  2
+ ],
+ "sniper_assassinate": [
+  "sniper",
+  "Assassinate",
+  3
+ ],
+ "spirit_breaker_charge_of_darkness": [
+  "spirit-breaker",
+  "Charge of Darkness",
+  3
+ ],
+ "spirit_breaker_bulldoze": [
+  "spirit-breaker",
+  "Bulldoze",
+  5
+ ],
+ "spirit_breaker_greater_bash": [
+  "spirit-breaker",
+  "Greater Bash",
+  4
+ ],
+ "spirit_breaker_nether_strike": [
+  "spirit-breaker",
+  "Nether Strike",
+  4
+ ],
+ "techies_sticky_bomb": [
+  "techies",
+  "Sticky Bomb",
+  4
+ ],
+ "techies_reactive_tazer": [
+  "techies",
+  "Reactive Tazer",
+  4
+ ],
+ "techies_suicide": [
+  "techies",
+  "Blast Off!",
+  4
+ ],
+ "techies_minefield_sign": [
+  "techies",
+  "Minefield Sign",
+  0
+ ],
+ "techies_land_mines": [
+  "techies",
+  "Proximity Mines",
+  4
+ ],
+ "techies_reactive_tazer_stop": [
+  "techies",
+  "Detonate Tazer",
+  0
+ ],
+ "techies_focused_detonate": [
+  "techies",
+  "Detonate M.A.D.",
+  0
+ ],
+ "shredder_whirling_death": [
+  "timbersaw",
+  "Whirling Death",
+  4
+ ],
+ "shredder_timber_chain": [
+  "timbersaw",
+  "Timber Chain",
+  4
+ ],
+ "shredder_reactive_armor": [
+  "timbersaw",
+  "Reactive Armor",
+  4
+ ],
+ "shredder_flamethrower": [
+  "timbersaw",
+  "Flamethrower",
+  2
+ ],
+ "shredder_chakram": [
+  "timbersaw",
+  "Chakram",
+  3
+ ],
+ "shredder_return_chakram": [
+  "timbersaw",
+  "Return Chakram",
+  0
+ ],
+ "troll_warlord_whirling_axes_ranged": [
+  "troll-warlord",
+  "Whirling Axes (Ranged)",
+  4
+ ],
+ "troll_warlord_whirling_axes_melee": [
+  "troll-warlord",
+  "Whirling Axes (Melee)",
+  4
+ ],
+ "troll_warlord_fervor": [
+  "troll-warlord",
+  "Fervor",
+  3
+ ],
+ "troll_warlord_berserkers_rage": [
+  "troll-warlord",
+  "Berserker's Rage",
+  4
+ ],
+ "troll_warlord_battle_trance": [
+  "troll-warlord",
+  "Battle Trance",
+  5
+ ],
+ "ursa_earthshock": [
+  "ursa",
+  "Earthshock",
+  3
+ ],
+ "ursa_overpower": [
+  "ursa",
+  "Overpower",
+  3
+ ],
+ "ursa_fury_swipes": [
+  "ursa",
+  "Fury Swipes",
+  3
+ ],
+ "ursa_enrage": [
+  "ursa",
+  "Enrage",
+  3
+ ],
+ "venomancer_venomous_gale": [
+  "venomancer",
+  "Venomous Gale",
+  4
+ ],
+ "venomancer_snakebite": [
+  "venomancer",
+  "Snakekiss",
+  4
+ ],
+ "venomancer_plague_ward": [
+  "venomancer",
+  "Plague Ward",
+  3
+ ],
+ "venomancer_noxious_plague": [
+  "venomancer",
+  "Noxious Plague",
+  4
+ ],
+ "void_spirit_aether_remnant": [
+  "void-spirit",
+  "Aether Remnant",
+  4
+ ],
+ "void_spirit_dissimilate": [
+  "void-spirit",
+  "Dissimilate",
+  3
+ ],
+ "void_spirit_resonant_pulse": [
+  "void-spirit",
+  "Resonant Pulse",
+  6
+ ],
+ "void_spirit_astral_step": [
+  "void-spirit",
+  "Astral Step",
+  4
+ ],
+ "windrunner_shackleshot": [
+  "windranger",
+  "Shackleshot",
+  4
+ ],
+ "windrunner_powershot": [
+  "windranger",
+  "Powershot",
+  4
+ ],
+ "windrunner_windrun": [
+  "windranger",
+  "Windrun",
+  4
+ ],
+ "windrunner_gale_force": [
+  "windranger",
+  "Gale Force",
+  0
+ ],
+ "windrunner_whirlwind_stop": [
+  "windranger",
+  "Focus Fire Cancel",
+  0
+ ],
+ "windrunner_focusfire": [
+  "windranger",
+  "Focus Fire",
+  4
+ ]
+}

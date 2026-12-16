@@ -1,0 +1,38 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Балаган · Оверлей</title>
+<link rel="stylesheet" href="mini.css"><div id="mini"></div>
+<div id="grip" hidden><span></span></div>
+<script>
+const grip=document.getElementById('grip');
+let pointer=null;
+function drag(phase){
+ if(window.dragPanel)window.dragPanel(phase);
+ else window.chrome?.webview?.postMessage('drag-'+phase);
+}
+function finish(){
+ if(pointer===null)return;
+ const id=pointer;pointer=null;
+ if(grip.hasPointerCapture(id))grip.releasePointerCapture(id);
+ drag('end');
+}
+grip.addEventListener('pointerdown',event=>{
+ if(event.button!==0||pointer!==null||grip.hidden)return;
+ event.preventDefault();pointer=event.pointerId;
+ grip.setPointerCapture(pointer);drag('start');
+});
+grip.addEventListener('pointermove',event=>{
+ if(event.pointerId===pointer){
+  if(event.buttons&1)drag('move');else finish();
+ }
+});
+for(const type of ['pointerup','pointercancel','lostpointercapture']){
+ grip.addEventListener(type,event=>{if(event.pointerId===pointer)finish()});
+}
+window.showPanel=(content,w,h,edit='')=>{
+ const el=document.getElementById('mini');el.innerHTML=content;el.style.width=w+'px';
+ if(!edit)finish();
+ grip.hidden=!edit;grip.firstElementChild.textContent=edit;
+ window.onresize=()=>el.style.transform='scale('+innerWidth/w+','+innerHeight/h+')';onresize()
+};
+if(window.receivePanel)window.receivePanel(window.showPanel);
+else window.chrome?.webview?.postMessage('ready');
+</script></html>

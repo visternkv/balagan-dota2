@@ -1,0 +1,7 @@
+/bundle/
+__pycache__/
+*.pyc
+*.log
+*.exe
+*.zip
+.env*

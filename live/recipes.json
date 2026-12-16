@@ -1,0 +1,828 @@
+{
+ "Aether Lens": [
+  [
+   "Energy Booster",
+   "Void Stone"
+  ]
+ ],
+ "Aghanim's Scepter": [
+  [
+   "Point Booster",
+   "Staff of Wizardry",
+   "Ogre Axe",
+   "Blade of Alacrity"
+  ]
+ ],
+ "Black King Bar": [
+  [
+   "Mithril Hammer",
+   "Ogre Axe"
+  ]
+ ],
+ "Bracer": [
+  [
+   "Circlet",
+   "Gauntlets of Strength"
+  ]
+ ],
+ "Butterfly": [
+  [
+   "Eaglesong",
+   "Talisman of Evasion",
+   "Quarterstaff"
+  ]
+ ],
+ "Caduceus": [
+  [
+   "Force Staff",
+   "Phylactery"
+  ]
+ ],
+ "Crystalys": [
+  [
+   "Claymore",
+   "Blades of Attack"
+  ]
+ ],
+ "Daedalus": [
+  [
+   "Crystalys",
+   "Demon Edge"
+  ]
+ ],
+ "Desolator": [
+  [
+   "Mithril Hammer",
+   "Mithril Hammer",
+   "Orb of Blight"
+  ]
+ ],
+ "Dragon Lance": [
+  [
+   "Blade of Alacrity",
+   "Belt of Strength"
+  ]
+ ],
+ "Eul's Scepter of Divinity": [
+  [
+   "Staff of Wizardry",
+   "Void Stone",
+   "Wind Lace"
+  ]
+ ],
+ "Eye of Skadi": [
+  [
+   "Ultimate Orb",
+   "Ultimate Orb",
+   "Orb of Frost"
+  ]
+ ],
+ "Falcon Blade": [
+  [
+   "Blades of Attack",
+   "Fluffy Hat",
+   "Sage's Mask"
+  ]
+ ],
+ "Force Staff": [
+  [
+   "Staff of Wizardry",
+   "Fluffy Hat"
+  ]
+ ],
+ "Gleipnir": [
+  [
+   "Rod of Atos",
+   "Point Booster",
+   "Chasm Stone"
+  ]
+ ],
+ "Hurricane Pike": [
+  [
+   "Force Staff",
+   "Dragon Lance"
+  ]
+ ],
+ "Hydra's Breath": [
+  [
+   "Specialist's Array",
+   "Dragon Lance",
+   "Orb of Venom"
+  ]
+ ],
+ "Kaya": [
+  [
+   "Staff of Wizardry",
+   "Robe of the Magi"
+  ]
+ ],
+ "Kaya and Sange": [
+  [
+   "Kaya",
+   "Sange"
+  ]
+ ],
+ "Maelstrom": [
+  [
+   "Mithril Hammer",
+   "Gloves of Haste"
+  ]
+ ],
+ "Mage Slayer": [
+  [
+   "Perseverance",
+   "Cloak",
+   "Blades of Attack",
+   "Orb of Venom"
+  ]
+ ],
+ "Manta Style": [
+  [
+   "Yasha",
+   "Diadem"
+  ]
+ ],
+ "Mjollnir": [
+  [
+   "Maelstrom",
+   "Hyperstone"
+  ]
+ ],
+ "Necronomicon": [
+  [
+   "Staff of Wizardry",
+   "Belt of Strength"
+  ]
+ ],
+ "Necronomicon 2": [
+  [
+   "Necronomicon"
+  ]
+ ],
+ "Necronomicon 3": [
+  [
+   "Necronomicon 2"
+  ]
+ ],
+ "Null Talisman": [
+  [
+   "Circlet",
+   "Mantle of Intelligence"
+  ]
+ ],
+ "Perseverance": [
+  [
+   "Ring of Health",
+   "Void Stone"
+  ]
+ ],
+ "Phylactery": [
+  [
+   "Perseverance",
+   "Diadem"
+  ]
+ ],
+ "Power Treads": [
+  [
+   "Boots of Speed",
+   "Gloves of Haste",
+   "Belt of Strength"
+  ],
+  [
+   "Boots of Speed",
+   "Gloves of Haste",
+   "Robe of the Magi"
+  ],
+  [
+   "Boots of Speed",
+   "Gloves of Haste",
+   "Band of Elvenskin"
+  ]
+ ],
+ "Rod of Atos": [
+  [
+   "Staff of Wizardry",
+   "Vitality Booster"
+  ]
+ ],
+ "Sange": [
+  [
+   "Ogre Axe",
+   "Belt of Strength"
+  ]
+ ],
+ "Sange and Yasha": [
+  [
+   "Sange",
+   "Yasha"
+  ]
+ ],
+ "Satanic": [
+  [
+   "Reaver",
+   "Claymore",
+   "Morbid Mask"
+  ]
+ ],
+ "Specialist's Array": [
+  [
+   "Blade of Alacrity",
+   "Broadsword"
+  ]
+ ],
+ "Swift Blink": [
+  [
+   "Blink Dagger",
+   "Eaglesong"
+  ]
+ ],
+ "Vampire Fangs": [
+  [
+   "Morbid Mask",
+   "Voodoo Mask"
+  ]
+ ],
+ "Wind Waker": [
+  [
+   "Eul's Scepter of Divinity",
+   "Mystic Staff"
+  ]
+ ],
+ "Wraith Band": [
+  [
+   "Circlet",
+   "Slippers of Agility"
+  ]
+ ],
+ "Yasha": [
+  [
+   "Blade of Alacrity",
+   "Band of Elvenskin"
+  ]
+ ],
+ "Yasha and Kaya": [
+  [
+   "Yasha",
+   "Kaya"
+  ]
+ ],
+ "Starforge": [
+  [
+   "Meteor Hammer",
+   "Ultimate Orb"
+  ]
+ ],
+ "Treads of Ermacor": [
+  [
+   "Power Treads",
+   "Vambrace"
+  ]
+ ],
+ "Vambrace": [
+  [
+   "Bracer",
+   "Bracer"
+  ],
+  [
+   "Null Talisman",
+   "Null Talisman"
+  ],
+  [
+   "Wraith Band",
+   "Wraith Band"
+  ]
+ ],
+ "Book of the Dead": [
+  [
+   "Necronomicon"
+  ]
+ ],
+ "Ballista": [
+  [
+   "Enchanted Quiver",
+   "Dragon Lance"
+  ]
+ ],
+ "Enchanted Quiver": [
+  [
+   "Broadsword",
+   "Staff of Wizardry"
+  ]
+ ],
+ "Timeless Relic": [
+  [
+   "Fairy's Trinket",
+   "Mystic Staff"
+  ]
+ ],
+ "Fairy's Trinket": [
+  [
+   "Fluffy Hat",
+   "Mantle of Intelligence"
+  ]
+ ],
+ "Force Boots": [
+  [
+   "Boots of Speed",
+   "Force Staff",
+   "Aether Lens"
+  ]
+ ],
+ "Prince's Knife": [
+  [
+   "Falcon Blade",
+   "Mage Slayer"
+  ]
+ ],
+ "Spell Prism": [
+  [
+   "Quickening Charm",
+   "Ultimate Orb"
+  ]
+ ],
+ "Quickening Charm": [
+  [
+   "Perseverance"
+  ]
+ ],
+ "Paladin Sword": [
+  [
+   "Sange",
+   "Vampire Fangs"
+  ]
+ ],
+ "Trident": [
+  [
+   "Kaya",
+   "Sange",
+   "Yasha"
+  ],
+  [
+   "Kaya and Sange",
+   "Yasha"
+  ],
+  [
+   "Sange and Yasha",
+   "Kaya"
+  ],
+  [
+   "Yasha and Kaya",
+   "Sange"
+  ]
+ ],
+ "Khanda": [
+  [
+   "Phylactery",
+   "Crystalys"
+  ]
+ ],
+ "Watcher's Gaze": [
+  [
+   "Desolator",
+   "Helm of Iron Will"
+  ]
+ ],
+ "Apex": [
+  [
+   "Vambrace",
+   "Reaver"
+  ],
+  [
+   "Vambrace",
+   "Mystic Staff"
+  ],
+  [
+   "Vambrace",
+   "Eaglesong"
+  ]
+ ],
+ "Armlet of Mordiggian": [
+  [
+   "Helm of Iron Will",
+   "Gloves of Haste",
+   "Blades of Attack"
+  ]
+ ],
+ "Assault Cuirass": [
+  [
+   "Buckler",
+   "Hyperstone",
+   "Platemail"
+  ]
+ ],
+ "Broom Handle": [
+  [
+   "Ring of Protection",
+   "Quelling Blade"
+  ]
+ ],
+ "Buckler": [
+  [
+   "Ring of Protection"
+  ]
+ ],
+ "Consecrated Wraps": [
+  [
+   "Vitality Booster",
+   "Shawl",
+   "Crown"
+  ]
+ ],
+ "Crimson Guard": [
+  [
+   "Vanguard",
+   "Buckler",
+   "Helm of Iron Will"
+  ]
+ ],
+ "Echo Sabre": [
+  [
+   "Ogre Axe",
+   "Broadsword",
+   "Void Stone"
+  ]
+ ],
+ "Harpoon": [
+  [
+   "Echo Sabre",
+   "Dragon Lance"
+  ]
+ ],
+ "Overwhelming Blink": [
+  [
+   "Blink Dagger",
+   "Reaver"
+  ]
+ ],
+ "Phase Boots": [
+  [
+   "Boots of Speed",
+   "Chainmail",
+   "Blades of Attack"
+  ]
+ ],
+ "Pipe of Insight": [
+  [
+   "Ring of Tarrasque",
+   "Cloak",
+   "Shawl"
+  ]
+ ],
+ "Radiance": [
+  [
+   "Sacred Relic",
+   "Talisman of Evasion"
+  ]
+ ],
+ "Ring of Basilius": [
+  [
+   "Sage's Mask"
+  ]
+ ],
+ "Ristul's Devotion": [
+  [
+   "Vladmir's Offering",
+   "Splintmail",
+   "Voodoo Mask"
+  ]
+ ],
+ "Sabatons of Mordiggian": [
+  [
+   "Phase Boots",
+   "Armlet of Mordiggian"
+  ]
+ ],
+ "Shiva's Guard": [
+  [
+   "Platemail",
+   "Splintmail",
+   "Chasm Stone"
+  ]
+ ],
+ "Vanguard": [
+  [
+   "Vitality Booster",
+   "Ring of Health"
+  ]
+ ],
+ "Vladmir's Offering": [
+  [
+   "Buckler",
+   "Ring of Basilius",
+   "Morbid Mask",
+   "Blades of Attack"
+  ]
+ ],
+ "Penta-Edged Sword": [
+  [
+   "Broom Handle",
+   "Broadsword",
+   "Sacred Relic"
+  ]
+ ],
+ "Havoc Hammer": [
+  [
+   "Reaver",
+   "Chasm Stone",
+   "Mithril Hammer"
+  ]
+ ],
+ "Elven Tunic": [
+  [
+   "Pelt of the Old Wolf",
+   "Hyperstone",
+   "Talisman of Evasion"
+  ]
+ ],
+ "Pelt of the Old Wolf": [
+  [
+   "Wind Lace",
+   "Ring of Protection",
+   "Talisman of Evasion"
+  ]
+ ],
+ "Giant's Ring": [
+  [
+   "Ring of Health",
+   "Reaver",
+   "Ogre Axe"
+  ]
+ ],
+ "Minotaur Horn": [
+  [
+   "Sange",
+   "Vanguard",
+   "Wind Lace"
+  ]
+ ],
+ "Vermillion Robe": [
+  [
+   "Radiance",
+   "Crimson Guard"
+  ]
+ ],
+ "Arcanist's Armor": [
+  [
+   "Consecrated Wraps",
+   "Pipe of Insight",
+   "Buckler"
+  ]
+ ],
+ "Arcane Blink": [
+  [
+   "Blink Dagger",
+   "Mystic Staff"
+  ]
+ ],
+ "Arcane Boots": [
+  [
+   "Boots of Speed",
+   "Ring of Basilius",
+   "Wizard Hat"
+  ]
+ ],
+ "Bloodstone": [
+  [
+   "Veil of Discord",
+   "Soul Booster"
+  ]
+ ],
+ "Boots of Bearing": [
+  [
+   "Tranquil Boots",
+   "Drum of Endurance",
+   "Ring of Tarrasque"
+  ]
+ ],
+ "Crella's Crozier": [
+  [
+   "Ghost Scepter",
+   "Soul Booster"
+  ]
+ ],
+ "Dagon": [
+  [
+   "Point Booster",
+   "Crown",
+   "Wizard Hat"
+  ]
+ ],
+ "Dagon 2": [
+  [
+   "Dagon"
+  ]
+ ],
+ "Dagon 3": [
+  [
+   "Dagon 2"
+  ]
+ ],
+ "Dagon 4": [
+  [
+   "Dagon 3"
+  ]
+ ],
+ "Dagon 5": [
+  [
+   "Dagon 4"
+  ]
+ ],
+ "Drum of Endurance": [
+  [
+   "Headdress",
+   "Belt of Strength",
+   "Wind Lace"
+  ]
+ ],
+ "Glimmer Cape": [
+  [
+   "Shadow Amulet",
+   "Shawl"
+  ]
+ ],
+ "Guardian Greaves": [
+  [
+   "Arcane Boots",
+   "Mekansm"
+  ]
+ ],
+ "Headdress": [
+  [
+   "Ring of Regen"
+  ]
+ ],
+ "Mekansm": [
+  [
+   "Headdress",
+   "Chainmail"
+  ]
+ ],
+ "Octarine Core": [
+  [
+   "Soul Booster",
+   "Tiara of Selemene"
+  ]
+ ],
+ "Pavise": [
+  [
+   "Wizard Hat",
+   "Fluffy Hat",
+   "Ring of Protection"
+  ]
+ ],
+ "Solar Crest": [
+  [
+   "Pavise",
+   "Chainmail",
+   "Wind Lace"
+  ]
+ ],
+ "Soul Booster": [
+  [
+   "Point Booster",
+   "Vitality Booster",
+   "Energy Booster"
+  ]
+ ],
+ "Tranquil Boots": [
+  [
+   "Boots of Speed",
+   "Wind Lace",
+   "Ring of Regen"
+  ]
+ ],
+ "Veil of Discord": [
+  [
+   "Voodoo Mask",
+   "Robe of the Magi",
+   "Fluffy Hat"
+  ]
+ ],
+ "Wand of the Brine": [
+  [
+   "Mystic Staff",
+   "Kaya"
+  ]
+ ],
+ "Trickster Cloak": [
+  [
+   "Solar Crest",
+   "Glimmer Cape"
+  ]
+ ],
+ "Devil's Will": [
+  [
+   "Dagon"
+  ]
+ ],
+ "Telescope": [
+  [
+   "Keen Optic",
+   "Aether Lens",
+   "Ultimate Orb"
+  ]
+ ],
+ "Keen Optic": [
+  [
+   "Sage's Mask",
+   "Mantle of Intelligence"
+  ]
+ ],
+ "Mask of Madness": [
+  [
+   "Morbid Mask",
+   "Quarterstaff"
+  ]
+ ],
+ "Vindicator's Axe": [
+  [
+   "Mask of Madness",
+   "Demon Edge",
+   "Yasha"
+  ]
+ ],
+ "Moon Shard": [
+  [
+   "Hyperstone",
+   "Hyperstone"
+  ]
+ ],
+ "Slippers of the Abyss": [
+  [
+   "Phase Boots",
+   "Mask of Madness",
+   "Talisman of Evasion"
+  ]
+ ],
+ "Bloodthorn": [
+  [
+   "Orchid Malevolence",
+   "Oblivion Staff"
+  ]
+ ],
+ "Ethereal Blade": [
+  [
+   "Ultimate Orb",
+   "Ghost Scepter"
+  ]
+ ],
+ "Oblivion Staff": [
+  [
+   "Blitz Knuckles",
+   "Robe of the Magi",
+   "Sage's Mask"
+  ]
+ ],
+ "Orchid Malevolence": [
+  [
+   "Oblivion Staff",
+   "Claymore"
+  ]
+ ],
+ "Refresher Orb": [
+  [
+   "Ring of Tarrasque",
+   "Tiara of Selemene"
+  ]
+ ],
+ "Battle Fury": [
+  [
+   "Perseverance",
+   "Broadsword",
+   "Broadsword",
+   "Quelling Blade"
+  ]
+ ],
+ "Parasma": [
+  [
+   "Witch Blade",
+   "Mystic Staff"
+  ]
+ ],
+ "Witch Blade": [
+  [
+   "Oblivion Staff",
+   "Chainmail"
+  ]
+ ],
+ "Monkey King Bar": [
+  [
+   "Demon Edge",
+   "Blitz Knuckles",
+   "Quarterstaff"
+  ]
+ ],
+ "Soul Ring": [
+  [
+   "Ring of Protection",
+   "Gauntlets of Strength",
+   "Gauntlets of Strength"
+  ]
+ ],
+ "Meteor Hammer": [
+  [
+   "Kaya",
+   "Crown"
+  ]
+ ]
+}
