@@ -1,5 +1,7 @@
 # <img src="web/mask.svg" width="36" alt=""> Балаган 1.0 · Dota 2
 
+[`dota2`](https://github.com/topics/dota2) · [`dota2-overlay`](https://github.com/topics/dota2-overlay) · [`dota2-helper`](https://github.com/topics/dota2-helper) · [`dark-carnival`](https://github.com/topics/dark-carnival)
+
 Помощник для режима «Балаган безумия» события «Тёмный карнавал». Сравнивает варианты в лавке с выбранной сборкой и показывает рекомендации поверх игры. Доступны русский и английский интерфейсы.
 
 **[Скачать полную версию для Windows x64](https://github.com/visternkv/balagan-dota2/releases/download/v1.0/Balagan-1.0-Full.zip)** · [Все файлы релиза](https://github.com/visternkv/balagan-dota2/releases/tag/v1.0) · [Контрольные суммы SHA-256](https://github.com/visternkv/balagan-dota2/releases/download/v1.0/Balagan-1.0-SHA256.txt)
