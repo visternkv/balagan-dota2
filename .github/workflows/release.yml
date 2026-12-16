@@ -1,0 +1,64 @@
+name: Build Windows release 1.0
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 64fe1a35d8c5bf72f5019281494624e90267356b
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Test recommendations, updates and screen recognition
+        run: |
+          go test ./live
+          node tests/data.cjs
+          node tests/feed.cjs
+          node tests/overlays.cjs
+      - name: Build and verify Windows packages
+        run: |
+          bash build.sh
+          curl -fLsS --retry 3 -o "$RUNNER_TEMP/electron.zip" https://github.com/electron/electron/releases/download/v45.7.0/electron-v45.7.0-win32-x64.zip
+          python3 portable/package.py "$RUNNER_TEMP/electron.zip"
+          mkdir dist
+          mv ../Balagan.exe dist/Balagan-1.0.exe
+          mv ../Balagan-1.0-Full.zip dist/
+          cd dist
+          sha256sum Balagan-1.0-Full.zip Balagan-1.0.exe | tee Balagan-1.0-SHA256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-x64
+          path: dist/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 1
+
+  upload:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: windows-x64
+      - name: Upload only to the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum -c Balagan-1.0-SHA256.txt
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v1.0" --jq .object.sha)" = 64fe1a35d8c5bf72f5019281494624e90267356b
+          test "$(gh release view v1.0 -R "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = true
+          gh release upload v1.0 -R "$GITHUB_REPOSITORY" Balagan-1.0-Full.zip Balagan-1.0.exe Balagan-1.0-SHA256.txt
