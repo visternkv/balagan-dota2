@@ -17,14 +17,10 @@ with runtime.open('rb') as stream:
 if digest != expected:
     raise ValueError('Expected official electron-v45.7.0-win32-x64.zip')
 run([sys.executable,'browser_build.py'], cwd=project, check=True)
-guide = (project/'Быстрый старт.txt').read_text(encoding='utf-8-sig')
-guide = guide[:guide.index('1. ')] + """1. Полная версия для Windows 10/11 x64 со встроенным движком.
-   Закройте старую версию. Нажмите на архив правой кнопкой и выберите
-   «Извлечь всё». Распакуйте в новую папку. Запустите Balagan.exe из неё.
-   Сохраните все файлы и подпапки рядом с Balagan.exe. Устанавливать
-   WebView2 не нужно. Журнал запуска лежит в %APPDATA%\\BalaganHelper\\portable.log
-
-""" + guide[guide.index('2. В Dota'):]
+guides = {
+    name: (project / name).read_text(encoding='utf-8-sig').replace('\n', '\r\n').encode('utf-8-sig')
+    for name in ('Быстрый старт.txt', 'Quick Start.txt')
+}
 archive = out/'Balagan-1.0-Full.zip'
 with TemporaryDirectory() as tmp:
     helper = Path(tmp)/'BalaganDisplay.exe'
@@ -35,7 +31,8 @@ with TemporaryDirectory() as tmp:
              'panel.html':project/'bundle'/'panel.html','BalaganDisplay.exe':helper}
     with ZipFile(runtime) as src, ZipFile(archive,'w',ZIP_DEFLATED,compresslevel=4) as dest:
         dest.writestr('Balagan.exe',src.read('electron.exe'))
-        dest.writestr('Быстрый старт.txt',guide.replace('\n','\r\n').encode('utf-8-sig'))
+        for name, data in guides.items():
+            dest.writestr(name, data)
         dest.write(project/'THIRD-PARTY.txt','THIRD-PARTY.txt')
         for name in src.namelist():
             if name.endswith('/') or name in ('electron.exe','resources/default_app.asar'):
@@ -47,6 +44,8 @@ with TemporaryDirectory() as tmp:
         assert z.testzip() is None
         assert z.read('Balagan.exe')[:2]==b'MZ'
         assert 'resources/default_app.asar' not in z.namelist()
+        for name, data in guides.items():
+            assert z.read(name) == data
         for name, f in files.items():
             assert z.read('resources/app/'+name) == f.read_bytes()
 print(archive,archive.stat().st_size)

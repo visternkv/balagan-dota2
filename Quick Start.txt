@@ -1,0 +1,13 @@
+﻿Balagan 1.0  •  Windows 10/11 x64
+
+1. Extract the entire ZIP to one folder and run Balagan.exe.
+   Select EN next to the settings icon for English.
+2. Set Dota 2 to Borderless Window mode.
+3. Start an event match and open the shop.
+   Tiers appear automatically. S is the best pick for your build.
+
+Alt + B — build    Alt + V — relics    Alt + W — main window
+Press Alt + Caps Lock to move the overlays. Press it again to lock them.
+
+Missing Balagan.exe? Download Balagan-1.0-Full.zip from
+https://github.com/visternkv/balagan-dota2/releases/latest

@@ -4,7 +4,9 @@
 
 Помощник для режима «Балаган безумия» события «Тёмный карнавал». Сравнивает варианты в лавке с выбранной сборкой и показывает рекомендации поверх игры. Доступны русский и английский интерфейсы.
 
-**[Скачать полную версию для Windows x64](https://github.com/visternkv/balagan-dota2/releases/download/v1.0/Balagan-1.0-Full.zip)** · [Все файлы релиза](https://github.com/visternkv/balagan-dota2/releases/tag/v1.0) · [Контрольные суммы SHA-256](https://github.com/visternkv/balagan-dota2/releases/download/v1.0/Balagan-1.0-SHA256.txt)
+**[Скачать полную версию для Windows x64](https://github.com/visternkv/balagan-dota2/releases/latest/download/Balagan-1.0-Full.zip)** · [Все файлы релиза](https://github.com/visternkv/balagan-dota2/releases/latest) · [Контрольные суммы SHA-256](https://github.com/visternkv/balagan-dota2/releases/latest/download/Balagan-1.0-SHA256.txt)
+
+[Быстрый старт (RU)](Быстрый%20старт.txt) · [Quick Start (EN)](Quick%20Start.txt)
 
 ## Установка на Windows 10 и 11 x64
 
@@ -14,7 +16,7 @@
 4. В Dota 2 включите оконный режим без рамки. Начните матч события, проверьте выбранного героя и нажмите звёздочку рядом с нужной сборкой.
 5. Откройте лавку. Помощник автоматически считывает видимые предметы и инвентарь. Буквы S, A, B и C показывают приоритет для сборки, где S — наивысший.
 
-Если вы выбрали [компактную версию Balagan-1.0.exe](https://github.com/visternkv/balagan-dota2/releases/download/v1.0/Balagan-1.0.exe), для запуска понадобится [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download-section).
+Если вы выбрали [компактную версию Balagan-1.0.exe](https://github.com/visternkv/balagan-dota2/releases/latest/download/Balagan-1.0.exe), для запуска понадобится [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download-section).
 
 ## Что видно в игре
 
