@@ -19,7 +19,9 @@ let sends=0,resizes=0;
 const win={
  loaded:true,webContents:{send(){sends++}},setBounds(rect){resizes++;this.rect=rect},
  setPosition(x,y){Object.assign(this.rect,{x,y})},getBounds(){return {...this.rect}},
- showInactive(){this.visible=true},hide(){this.visible=false},isVisible(){return this.visible},
+ showInactive(){this.visible=true;this.minimized=false},hide(){this.visible=false},isVisible(){return this.visible},
+ isMinimized(){return !!this.minimized},isAlwaysOnTop(){return !!this.topmost},
+ setAlwaysOnTop(v){this.topmost=v},moveTop(){this.zTop=true},
  setIgnoreMouseEvents(v){this.clickThrough=v}
 };
 Object.assign(mock,{items:win,tracker:{...win},picks:{...win}});
@@ -40,6 +42,13 @@ mock.position(win,p);
 mock.position(win,{...p});
 assert.equal(sends,1);
 assert.equal(resizes,1);
+// Alt+Tab may change OS visibility/z-order independently of our cache.
+for(let i=0;i<30;i++){
+ win.topmost=false;win.zTop=false;win.visible=(i%2===0);win.minimized=(i%3===0);
+ mock.position(win,{...p});
+ assert(win.visible&&win.topmost&&win.zTop&&!win.minimized);
+}
+assert.equal(sends,1); // identical content is not resent
 mock.position(win,{...p,content:'updated'});
 assert.equal(sends,2);
 assert.equal(resizes,1);

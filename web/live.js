@@ -4,6 +4,8 @@ let inGame=false,liveOffers=false,muteBuild=false,liveScreen=-1;
 let dismissed='',unavailable=false,seenHero='',heroFrames=0,confirmed='';
 let equipped=[],candidateBag='',bagFrames=0;
 let layoutFrame=null,layoutKey='',lastObservation;
+let lastPanelSync=0;
+const panelSyncInterval=900;
 function guardCapture(){
  clearTimeout(lastObservation);
  // If the screen helper stalls, do not strand stale hints over another window.
@@ -35,7 +37,7 @@ function stopLive(){
  if(liveOffers)offers=[];
  inGame=liveOffers=muteBuild=unavailable=false;
  dismissed=seenHero=confirmed=candidateBag='';
- liveScreen=-1;
+ liveScreen=-1;lastPanelSync=0;
  heroFrames=bagFrames=0;
  equipped=[];layoutFrame=null;layoutKey='';
 }
@@ -122,7 +124,12 @@ function handleLive(data){
   dismissed='';
   if(liveOffers||layoutFrame){if(liveOffers)offers=[];liveOffers=false;layoutFrame=null;layoutKey='';changed=true}
  }
- if(changed)render();
+ // Windows can hide or lower a non-activating overlay while an Alt+Tab
+ // happens entirely between observations. Identical OCR frames must still
+ // reconcile the requested windows (not recompute or change the build).
+ const now=Date.now();
+ if(changed){lastPanelSync=now;render()}
+ else if(now-lastPanelSync>=panelSyncInterval){lastPanelSync=now;refreshMini()}
 }
 function nextPurchase(b,owned){
  const wanted=n=>n&&!owned.has(n);

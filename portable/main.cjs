@@ -13,7 +13,7 @@ const settings=path.join(dir,'settings.json');
 const appDir=__dirname;
 const mainFile=path.join(appDir,'index.html');
 const panelFile=path.join(appDir,'panel.html');
-const title='Балаган 1.0 · Dota 2';
+const title='Балаган 1.0.1 · Dota 2';
 const windows=process.platform==='win32';
 const sandbox={sandbox:true,contextIsolation:true,nodeIntegration:false,backgroundThrottling:false,preload:path.join(appDir,'preload.cjs')};
 let main,items,picks,tracker,augment,special,special2,errors=[],displays=[],game=0,closeTimer,working=false,booting=true;
@@ -48,17 +48,17 @@ async function screens(){
   displays=screen.getAllDisplays().map(d=>({bounds:d.bounds,w:d.size.width,h:d.size.height}));
  }
 }
-let watcher=null,retryTimer,watchScreen=-1,wanted=false;
+let watcher=null,retryTimer,watchdog,watchScreen=-1,wanted=false;
 function stopWatcher(){
- clearTimeout(retryTimer);
+ clearTimeout(retryTimer);clearTimeout(watchdog);
  const old=watcher;watcher=null;
- if(old)old.stdin.end();
+ if(old){old.stdin.end();const kill=setTimeout(()=>{if(old.exitCode===null)old.kill()},1800);old.once('close',()=>clearTimeout(kill))}
 }
-function watch(enabled,monitor){
+function watch(enabled,monitor,force=false){
  if(!windows)return;
  wanted=enabled===true;
  monitor=Number.isInteger(monitor)?monitor:-1;
- if(wanted&&watcher&&monitor===watchScreen)return;
+ if(wanted&&watcher&&monitor===watchScreen&&!force)return;
  stopWatcher();watchScreen=monitor;
  if(!wanted)return;
  const proc=spawn(path.join(appDir,'BalaganDisplay.exe'),['watch',String(monitor)],{windowsHide:true,stdio:['pipe','pipe','ignore']});
@@ -71,11 +71,20 @@ function watch(enabled,monitor){
   let res;
   try{res=JSON.parse(line)}catch{return}
   if(res.active&&res.monitor>=0)game=res.monitor;
+  clearTimeout(watchdog);
+  // The worker normally reports inactivity on focus loss. A stuck capture
+  // while active should not leave the companion waiting forever.
+  if(res.active)watchdog=setTimeout(()=>{
+   if(watcher!==proc||!wanted)return;
+   logStartup('Auto scan stalled; restarting worker');
+   send('live',{active:false,failed:true});
+   watch(true,watchScreen,true);
+  },12000);
   send('live',res);
  });
  proc.on('close',()=>{
   if(watcher!==proc)return;
-  watcher=null;send('live',{active:false,failed:true});
+  clearTimeout(watchdog);watcher=null;send('live',{active:false,failed:true});
   if(wanted)retryTimer=setTimeout(()=>watch(true,watchScreen),5000);
  });
 }
@@ -114,7 +123,7 @@ function position(win,data){
  win.data=data;
  if(!win.loaded)return;
  if(!data){
-  if(win.sent){win.setIgnoreMouseEvents(true);win.hide()}
+  if(win.sent||win.isVisible()){win.setIgnoreMouseEvents(true);win.hide()}
   win.drag=null;win.sent=null;win.lastBounds=null;return;
  }
  if(win.drag&&data.edit&&win.drag.key===data.key)return;
@@ -160,7 +169,12 @@ function position(win,data){
  if(!old||old.content!==data.content||old.w!==data.w||old.h!==data.h||old.edit!==data.edit){
   win.webContents.send('panel',data);
  }
- if(!old||!win.isVisible())win.showInactive();
+ // The OS may lower a still-visible window without changing the data
+ // or dimensions. Reconcile z-order even when cached content is identical.
+ // Never activate the overlay or steal the game's keyboard focus.
+ if(!win.isAlwaysOnTop())win.setAlwaysOnTop(true,'screen-saver');
+ if(!old||!win.isVisible()||win.isMinimized())win.showInactive();
+ win.moveTop();
  win.sent=data;
 }
 function showPicks(data,delay=16000){
@@ -215,10 +229,19 @@ function bind(){
  }
 }
 function panel(transparent=false){
- const win=setupWindow({width:340,height:103,transparent,backgroundColor:transparent?'#00000000':'#101019',frame:false,focusable:false,resizable:false,movable:false,skipTaskbar:true,alwaysOnTop:true,hasShadow:false});
+ const win=setupWindow({width:340,height:103,transparent,backgroundColor:transparent?'#00000000':'#101019',frame:false,focusable:false,resizable:false,movable:false,minimizable:false,maximizable:false,skipTaskbar:true,alwaysOnTop:true,hasShadow:false});
  win.setIgnoreMouseEvents(true);
  win.setAlwaysOnTop(true,'screen-saver');
- win.loadFile(panelFile).catch(()=>send('notice',local('Не удалось загрузить мини-окно','Could not load overlay')));
+ let retry=null;
+ const load=()=>win.loadFile(panelFile).catch(()=>send('notice',local('Не удалось загрузить мини-окно','Could not load overlay')));
+ win.webContents.on('render-process-gone',(_,details)=>{
+  win.loaded=false;win.sent=null;win.lastBounds=null;win.data=null;
+  win.setIgnoreMouseEvents(true);win.hide();
+  logStartup('Overlay renderer stopped ('+details.reason+')');
+  clearTimeout(retry);retry=setTimeout(()=>{if(!win.isDestroyed())load()},2000);
+ });
+ win.once('closed',()=>clearTimeout(retry));
+ load();
  return win;
 }
 ipcMain.on('panel-ready',event=>{
@@ -227,7 +250,7 @@ ipcMain.on('panel-ready',event=>{
  }
 });
 function local(ru,en){return st.lang==='en'?en:ru}
-function titleForLanguage(){main.setTitle(local(title,'Balagan 1.0 · Dota 2'))}
+function titleForLanguage(){main.setTitle(local(title,'Balagan 1.0.1 · Dota 2'))}
 function save(data){
  if(!data||typeof data.hero!=='string'||!Array.isArray(data.claimed))return;
  const changed=st.control!==data.control,langChanged=st.lang!==data.lang;
@@ -265,7 +288,7 @@ function fail(reason){
  app.quit();
 }
 async function start(){
- logStartup('Balagan 1.0 Full starting');
+ logStartup('Balagan 1.0.1 Full starting');
  try{const data=JSON.parse(fs.readFileSync(settings,'utf8'));if(data&&data.hero)st=data}catch{}
  const {width,height}=screen.getPrimaryDisplay().workAreaSize;
  main=setupWindow({title,width:Math.min(1190,width),height:Math.min(900,height),minWidth:600,minHeight:420,icon:path.join(appDir,'balagan.ico')});

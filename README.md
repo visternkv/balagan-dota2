@@ -1,22 +1,22 @@
-# <img src="web/mask.svg" width="36" alt=""> Балаган 1.0 · Dota 2
+# <img src="web/mask.svg" width="36" alt=""> Балаган 1.0.1 · Dota 2
 
 [`dota2`](https://github.com/topics/dota2) · [`dota2-overlay`](https://github.com/topics/dota2-overlay) · [`dota2-helper`](https://github.com/topics/dota2-helper) · [`dark-carnival`](https://github.com/topics/dark-carnival)
 
 Помощник для режима «Балаган безумия» события «Тёмный карнавал». Сравнивает варианты в лавке с выбранной сборкой и показывает рекомендации поверх игры. Доступны русский и английский интерфейсы.
 
-**[Скачать полную версию для Windows x64](https://github.com/visternkv/balagan-dota2/releases/latest/download/Balagan-1.0-Full.zip)** · [Все файлы релиза](https://github.com/visternkv/balagan-dota2/releases/latest) · [Контрольные суммы SHA-256](https://github.com/visternkv/balagan-dota2/releases/latest/download/Balagan-1.0-SHA256.txt)
+**[Скачать полную версию для Windows x64](https://github.com/visternkv/balagan-dota2/releases/download/v1.0.1/Balagan-1.0.1-Full.zip)** · [Все файлы релиза](https://github.com/visternkv/balagan-dota2/releases/latest) · [Контрольные суммы SHA-256](https://github.com/visternkv/balagan-dota2/releases/download/v1.0.1/Balagan-1.0.1-SHA256.txt)
 
 [Быстрый старт (RU)](Быстрый%20старт.txt) · [Quick Start (EN)](Quick%20Start.txt)
 
 ## Установка на Windows 10 и 11 x64
 
-1. Скачайте **Balagan-1.0-Full.zip** по ссылке выше. Это один архив со всеми файлами программы. Кнопка **Code → Download ZIP** скачивает исходники.
+1. Скачайте **Balagan-1.0.1-Full.zip** по ссылке выше. Это один архив со всеми файлами программы. Кнопка **Code → Download ZIP** скачивает исходники.
 2. Закройте предыдущую версию. Щёлкните по архиву правой кнопкой мыши и выберите **Извлечь всё**. Выберите новую папку.
 3. Запустите **Balagan.exe** из распакованной папки. Оставьте рядом все файлы и подпапки. Полная версия включает среду запуска, отдельно устанавливать WebView2 не нужно.
 4. В Dota 2 включите оконный режим без рамки. Начните матч события, проверьте выбранного героя и нажмите звёздочку рядом с нужной сборкой.
 5. Откройте лавку. Помощник автоматически считывает видимые предметы и инвентарь. Буквы S, A, B и C показывают приоритет для сборки, где S — наивысший.
 
-Если вы выбрали [компактную версию Balagan-1.0.exe](https://github.com/visternkv/balagan-dota2/releases/latest/download/Balagan-1.0.exe), для запуска понадобится [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download-section).
+Если вы выбрали [предыдущую компактную версию Balagan-1.0.exe](https://github.com/visternkv/balagan-dota2/releases/download/v1.0-r2/Balagan-1.0.exe) (без исправления 1.0.1), для запуска понадобится [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download-section).
 
 ## Что видно в игре
 
